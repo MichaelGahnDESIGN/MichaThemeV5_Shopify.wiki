@@ -15,5 +15,8 @@ Nein. Die Kasse gehört Shopify. Nach unserem Kenntnisstand stellst du sie unter
 **Kann ich eigene Farbpaletten speichern?**
 Bei Shopify nicht. Siehe [Farben und Colorpicker](Farben-und-Colorpicker).
 
+**Warum haben WooCommerce, JTL-Shop und Shopware Presets, Farbpalette und Layout-Einstellungen und Shopify nicht?**
+Dort gibt es ein Plugin mit eigener Einstellungsseite. Für Shopify gibt es noch keine App. Alles, was das Theme kann, stellst du im Theme-Editor unter Theme-Einstellungen ein.
+
 **Ist das Theme fertig?**
 Nein, es ist ein Entwurf (Pre-Alpha) und noch in keinem echten Shop getestet. Bitte erst im Test-Shop probieren.

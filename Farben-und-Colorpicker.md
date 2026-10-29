@@ -15,4 +15,4 @@ Bei Shopify nutzt du den **eigenen Farbwähler von Shopify** im Theme-Editor. Da
 
 **Gespeicherte Farbpaletten sind bei Shopify nicht möglich.** Der Theme-Editor kann keine eigene Palette merken. Schreib dir wichtige Farben als HEX-Wert auf, zum Beispiel `#c8161a`.
 
-Bei den anderen MichaThemeV5-Themes (WooCommerce, Shopware, JTL-Shop) kommt ein eigener Colorpicker mit Palette in Version 0.5.0 über die Plugin-Einstellungsseiten.
+Bei den anderen MichaThemeV5-Themes gibt es den eigenen Colorpicker mit Palette schon, und zwar in den Einstellungsseiten der Plugins: WooCommerce (Plugin ab 0.5.0), JTL-Shop 5 (Plugin ab 0.5.1) und Shopware 6 (Admin-Modul ab 0.5.1). Für Shopify gibt es das nicht.
