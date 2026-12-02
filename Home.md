@@ -1,16 +1,94 @@
 # MichaThemeV5 für Shopify
 
-Willkommen im Wiki. Hier steht alles in einfachen Schritten.
+Ein Theme für deinen Shopify-Shop mit Hell- und Dunkelmodus und lokalen Schriften.
 
-**Stand:** Version 0.4.1, Entwurf (Pre-Alpha). Das Theme ist noch nicht in einem echten Shop getestet. Probiere es bitte zuerst in einem Test-Shop aus.
+**Aktuelle Version: 2.1.1** (Stand des Wikis: 03.12.2026)
+
+⚠️ Mach vor jeder Installation und vor jedem Update eine Sicherung von Shop und Datenbank. Probiere Neues zuerst in einem Test-Shop.
 
 ## Seiten
 
-1. [Installation](Installation): Theme herunterladen, prüfen und hochladen.
+1. [Installation](Installation): Herunterladen, prüfen, hochladen.
 2. [Einstellungen](Einstellungen): Wo du was im Theme-Editor findest.
-3. [Icon-Leiste](Icon-Leiste): Die Symbole oben rechts (Hell/Dunkel, Glocke, Favoriten, Konto, Warenkorb).
-4. [Farben und Colorpicker](Farben-und-Colorpicker): Akzentfarbe wählen und was bei Shopify nicht geht.
-5. [FAQ](FAQ): Häufige Fragen.
-6. [Changelog](Changelog): Was sich in welcher Version geändert hat.
+3. [Icon-Leiste](Icon-Leiste): Die Symbole oben rechts.
+4. [Farben und Colorpicker](Farben-und-Colorpicker): Akzentfarbe wählen.
+5. [Lizenz und Updates](Lizenz-und-Updates): Warum es keinen Lizenzcode gibt und wie du aktualisierst.
+6. [Weitere Plugins](Weitere-Plugins): Andere Produkte von Michael Gahn DESIGN.
+7. [FAQ](FAQ): Häufige Fragen.
+8. [Changelog](Changelog): Was sich geändert hat.
 
-Den Code und die Downloads findest du im Repo: https://github.com/MichaelGahnDESIGN/MichaThemeV5_Shopify
+Code und Downloads: https://github.com/MichaelGahnDESIGN/MichaThemeV5_Shopify · [Alle Releases](https://github.com/MichaelGahnDESIGN/MichaThemeV5_Shopify/releases)
+
+⚠️ Das Theme ist noch nicht in einem echten Shop getestet. Die Benachrichtigungs-App läuft bei Shopify erst in der neuen Version, wenn Michael sie selbst ausgerollt hat.
+
+## Verwandte MGD Projekte
+
+<details><summary>Alle MGD-Skills und Werkzeuge anzeigen</summary>
+
+| Projekt | Befehl | Wofür |
+|---|---|---|
+| [MGD_Todo_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL) | `/todo` | Aufgabenliste in einer HTML-Datei, dazu /board, /wissen, /fragenkatalog, /prozesse |
+| [MGD_DEV_SKILL](https://github.com/MichaelGahnDESIGN/MGD_DEV_SKILL) | `/dev` | Release, Sync, Backup, Cleanup, Tests und Wissensdokumentation |
+| [MGD_Autopilot_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Autopilot_SKILL) | `/autopilot` | Projektziele sicher unbeaufsichtigt abarbeiten |
+| [MGD_Backup_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Backup_SKILL) | `/backup` | Backups lokal, NAS und Cloud mit Prüfsummen |
+| [MGD_AI-Thread](https://github.com/MichaelGahnDESIGN/MGD_AI-Thread) | `/thread` | Ehrliche Übergabe, bevor das Kontextfenster voll ist |
+| [MGD_ProjectClean_SKILL](https://github.com/MichaelGahnDESIGN/MGD_ProjectClean_SKILL) | `/projectclean` | Abschluss und Aufräumen: Version, Tests, Commit, Doku, Backup |
+| [MGD_Living-Documentation](https://github.com/MichaelGahnDESIGN/MGD_Living-Documentation) | `/doku` | Lebendige Dokumentation: keine Entscheidung geht verloren |
+| [MGD_BugReport_SKILL](https://github.com/MichaelGahnDESIGN/MGD_BugReport_SKILL) | `/bugreport` | Handbuch für Bug-Reports, Feedback und QA in Apps |
+| [MGD_AI-PlayTest_SKILL](https://github.com/MichaelGahnDESIGN/MGD_AI-PlayTest_SKILL) | `/playtest` | Test aus Nutzerperspektive für KI-gebaute Funktionen |
+| [MGD_AI-Testaccount_SKILL](https://github.com/MichaelGahnDESIGN/MGD_AI-Testaccount_SKILL) | `/testaccount` | Testkonten per Plus-Adresse mit klaren Sicherheitsregeln |
+| [MGD_Software-Updater_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Software-Updater_SKILL) | `/software-updater` | Update-Systeme planen und umsetzen |
+| [MGD_Divi5-Dev_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Divi5-Dev_SKILL) | `/divi` | WordPress und Divi 5: Animationen, Plugins, Child-Themes |
+| [MGD_JTL-OPC_SKILL](https://github.com/MichaelGahnDESIGN/MGD_JTL-OPC_SKILL) | `/jtl-opc` | JTL-Shop-5-Seiten im OnPage Composer automatisch befüllen |
+| [MGD-SEO](https://github.com/MichaelGahnDESIGN/MGD-SEO) | `/seo` | SEO-Skill mit lokalem Prüfkern |
+| [MGD-Motion-Graphics-Video-Skill](https://github.com/MichaelGahnDESIGN/MGD-Motion-Graphics-Video-Skill) | `/mgd-video` | Reels, YouTube, Werbefilme und Animationen |
+| [MGD-Foundry-VTT_Skill](https://github.com/MichaelGahnDESIGN/MGD-Foundry-VTT_Skill) | `/vttl-notizbuch` | Foundry VTT und D&D-Notizbücher |
+| [MGD_AI-Basic-Projektordner_TOOL](https://github.com/MichaelGahnDESIGN/MGD_AI-Basic-Projektordner_TOOL) | `Vorlage` | Projektordner für ChatGPT Codex, Cowork und Claude Code |
+| [MGD_Docker_Projektbuilder](https://github.com/MichaelGahnDESIGN/MGD_Docker_Projektbuilder) | `Generator` | Docker-Plattform-Gerüste aus sechs Fragen |
+| [MGD_Claude-Codex_MCP](https://github.com/MichaelGahnDESIGN/MGD_Claude-Codex_MCP) | `MCP` | Lokales MCP für Aufgaben, Chat und Übergaben zwischen KI-Agenten |
+
+</details>
+
+Mit `/skill-update` (im Todo-Skill) holst du alle lokal installierten MGD-Skills auf den neuesten Stand.
+
+## Lizenz
+
+Kurz und einfach:
+
+- Das Theme gehört Michael Gahn DESIGN. Es gilt: **Alle Rechte vorbehalten** (siehe Datei `LICENSE`). Das heißt vereinfacht: Wer das Theme nutzen, weitergeben oder verändern will, braucht dafür die Erlaubnis von Michael Gahn DESIGN. Wie diese Erlaubnis genau aussieht, ist noch nicht festgelegt. Es ist keine Open-Source-Lizenz. So steht es auch in `theme/layout/theme.liquid` und so ist es bei den anderen MichaThemeV5-Themes.
+- Die Schriften im Theme stehen unter der SIL Open Font License 1.1. Die Texte stehen in `theme/snippets/mt-font-licenses.liquid`.
+- Fremder Code behält seine eigene Lizenz.
+
+Das ist keine Rechtsberatung; die Lizenzfrage wird noch rechtlich geprüft.
+
+## Impressum
+
+**Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)**
+
+Michael Gahn DESIGN  
+Michael Gahn  
+Dr.-Theodor-Brugsch Str. 12  
+08529 Plauen  
+Sachsen  
+Deutschland
+
+Tel.: +49 (0) 151 59156639  
+E-Mail: Anfrage@Michael-Gahn.de
+
+Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:  
+Steuernummer: 223/222/02451  
+Ust-ID: DE288143343
+
+Wir sind zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle weder verpflichtet noch bereit.
+
+**Redaktionell verantwortlich:**
+
+Michael Gahn DESIGN  
+Michael Gahn  
+Dr.-Theodor-Brugsch Str. 12  
+08529 Plauen  
+Sachsen  
+Deutschland
+
+Tel.: +49 (0) 151 59156639  
+E-Mail: Anfrage@Michael-Gahn.de
