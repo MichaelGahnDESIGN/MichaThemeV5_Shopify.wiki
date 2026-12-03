@@ -19,4 +19,4 @@ Bei Shopify nicht. Siehe [Farben und Colorpicker](Farben-und-Colorpicker).
 Dort gibt es ein Plugin mit eigener Einstellungsseite. Für Shopify gibt es noch keine App. Alles, was das Theme kann, stellst du im Theme-Editor unter Theme-Einstellungen ein.
 
 **Ist das Theme fertig?**
-Version 2.5.0 ist keine Vorabversion mehr. Sie ist aber noch in keinem echten Shop getestet. Bitte erst im Test-Shop probieren.
+Version 2.5.1 ist keine Vorabversion mehr. Sie ist aber noch in keinem echten Shop getestet. Bitte erst im Test-Shop probieren.
